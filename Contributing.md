@@ -1,5 +1,3 @@
-# Contributing
-
 1. **Fork the repository** (optional)
    - If you don't have write access to the repository, click on the "Fork" button on the top right corner of the repository page on GitHub.
    - Clone the forked repository to your local machine using `git clone <forked_repo_url>`.
