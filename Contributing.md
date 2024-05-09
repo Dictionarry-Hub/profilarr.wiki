@@ -1,8 +1,4 @@
-# Contributing to the Wiki
-
-Thank you for your interest in contributing to our wiki! This guide will walk you through the process of making changes and submitting them for review.
-
-## Steps to Contribute
+# Contributing
 
 1. **Fork the repository** (optional)
    - If you don't have write access to the repository, click on the "Fork" button on the top right corner of the repository page on GitHub.
