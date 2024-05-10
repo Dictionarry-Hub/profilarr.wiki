@@ -3,7 +3,7 @@ This page will guide you on setting up development instances of Radarr and Sonar
 # Setup
 1. **Install Docker Containers for Radarr and Sonarr**: Run `docker-compose up -d` to start the containers.
 
-2. **Set Authentication for Radarr and Sonarr**: Once the containers are up, access Radarr at <your-ip>:7887 and Sonarr at <your-ip>:8998. Set up authentication by navigating to Settings -> General and configuring the security settings.
+2. **Set Authentication for Radarr and Sonarr**: Once the containers are up, access Radarr at `<your-ip>:7887` and Sonarr at `<your-ip>:8998`. Set up authentication by navigating to Settings -> General and configuring the security settings.
 
 3. **Configure Profilarr**: After setting up the instances and noting down their API keys, run `py setup.py` to generate a config file. Update the the API key settings for the dev instances of Radarr and Sonarr
 
